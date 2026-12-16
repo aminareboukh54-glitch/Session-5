@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "titre": "PHP pour débutants",
+        "auteur": "Ahmed",
+        "categorie": "Programmation",
+        "annee": 2015,
+        "disponibilite": true
+    },
+    {
+        "id": 2,
+        "titre": "JavaScript facile",
+        "auteur": "Sara",
+        "categorie": "Programmation",
+        "annee": 2020,
+        "disponibilite": false
+    },
+    {
+        "id": 3,
+        "titre": "Le Petit Prince",
+        "auteur": "Antoine",
+        "categorie": "Roman",
+        "annee": 2005,
+        "disponibilite": true
+    },
+    {
+        "id": 4,
+        "titre": "HTML et CSS",
+        "auteur": "Youssef",
+        "categorie": "Programmation",
+        "annee": 2018,
+        "disponibilite": true
+    },
+    {
+        "id": 5,
+        "titre": "Les Misérables",
+        "auteur": "Victor Hugo",
+        "categorie": "Roman",
+        "annee": 2012,
+        "disponibilite": false
+    }
+]
